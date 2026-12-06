@@ -179,4 +179,4 @@ Issues and pull requests are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). Ch
 
 ## Licence
 
-MIT, see [LICENSE](LICENSE). three.js and the fonts keep their own licences, and the portraits of Spot are not covered by the MIT licence. See [NOTICE](NOTICE).
+MIT, see [LICENSE](LICENSE). three.js and the fonts keep their own licences, and the portraits of Spot are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) instead of MIT; they are also in the [Spot gallery](https://gitguy268.github.io/spot-gallery/). See [NOTICE](NOTICE).

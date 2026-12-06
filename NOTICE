@@ -14,7 +14,9 @@ same author, MIT.
 
 The portraits of Spot in docs/spot/ are AI-generated images of the author's dog, made for the
 author. One of them is also shown as the framed photo in the game (embedded in index.html).
-They are not covered by the MIT licence; ask before reusing them.
+They are not covered by the MIT licence; they are licensed under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/) by Lucas Van De Weerd. All pictures of Spot
+are collected at https://gitguy268.github.io/spot-gallery/
 
 All textures are painted in code at startup and all sounds are synthesised; the game ships no
 image or audio files of its own besides the icons and that portrait.
